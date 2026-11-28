@@ -2,6 +2,15 @@
 
 A web-based Natural Language Processing (NLP) application that translates text between multiple languages using pretrained Transformer-based neural machine translation models. It also offers language detection, translation history, favorites, text statistics, TXT export, and browser text-to-speech functionality.
 
+## Team Members
+
+| Name | Roll Number |
+|---|---|
+| **Bhragender Kumar Singh** | `2401730131` |
+| **Aayush Sharma** | `2401730128` |
+| **Gaurav Chauhan** | `2401730146` |
+
+
 ## Overview
 
 Language barriers can make communication, learning, travelling, and accessing information difficult. This project provides a user-friendly platform where users can enter text, select a target language, and receive a contextual translation.
